@@ -1,55 +1,31 @@
-# triagem-hospitalar-e-hash-estados
-projeto universitário com implementação de lista encadeada com prioridade para triagem hospitalar
-# 🏥 Atividade Prática - Estrutura de Dados / Programação III
-**UNINTER - 2026 | Prof. Me. Bruno Kostiuk**
+# Atividade Prática — Estrutura de Dados / Programação III
 
-## 👤 Aluno
-**Giliard Gomes Martins - RU: 4410793**
+Atividade acadêmica da UNINTER, realizada em 2026. O documento reúne o enunciado, os códigos apresentados e as orientações de teste das duas questões.
 
----
+**Aluno:** Giliard Gomes Martins — RU 4410793
 
-### 📌 Questão 1 de 2 - Lista Encadeada com Prioridade
-**Sistema de Triagem Hospitalar**
+**Professor:** Prof. Me. Bruno Kostiuk
 
-Regras implementadas:
-- Pacientes com cartão **Amarelo (A)** têm prioridade sobre Verde (V)
-- Numeração: **Verdes iniciam em 1** e **Amarelos em 201**
-- Lista Encadeada Simples, não circular
-- Funções exigidas:
-    - `inserirSemPrioridade(nodo)` -> insere no final
-    - `inserirComPrioridade(nodo)` -> insere após todos os "A" e antes dos "V"
-    - `inserir()` -> cria o nodo automaticamente
-    - `imprimirListaEspera()` 
-    - `atenderPaciente()`
-    - `menu()` -> opções 1-Adicionar, 2-Mostrar, 3-Chamar, 4-Sair
+## Questões
 
-**Teste exigido:** Inserir 3x V, 2x A, 2x V, 3x A nessa ordem + imprimir lista + atender 2 pacientes.
+### Lista encadeada com prioridade
 
-### 📌 Questão 2 de 2 - Tabela Hash com Listas Encadeadas
-**Cadastro de Estados Brasileiros**
+Implementação de uma fila de triagem hospitalar com lista simplesmente encadeada. Pacientes com cartão amarelo (`A`) têm prioridade sobre pacientes com cartão verde (`V`); a numeração começa em 201 para cartões amarelos e em 1 para cartões verdes.
 
-Regras implementadas:
-- Tabela Hash com **10 posições** (0 a 9)
-- Cada posição é uma Lista Encadeada
-- Função Hash: `(ASCII1 + ASCII2) MOD 10`
-- **Exceção: DF retorna sempre 7**
-- Inserção no **início** da lista
-- Inserção dos 27 estados + **estado fictício GM - Giliard Martins**
+O teste proposto insere pacientes nas sequências indicadas no enunciado, imprime a fila e atende dois pacientes.
 
-**Teste exigido:**
-1. Impressão da tabela vazia
-2. Impressão com 27 estados
-3. Impressão com estado fictício GM
+### Tabela hash com encadeamento
 
----
+Implementação de uma tabela hash de 10 posições para cadastrar os 26 estados brasileiros e o Distrito Federal. A função usa a soma dos valores ASCII das siglas módulo 10, com a exceção de `DF`, que sempre retorna a posição 7. A atividade também solicita a inclusão do estado fictício `GM — Giliard Martins`.
 
-## 🛠️ Tecnologias
+## Documento da atividade
+
+O código e o enunciado estão reunidos no documento:
+
+[Atividade Prática — Estrutura de Dados / Programação III](./Atividade%20Pratica%20-%20Estrutura%20de%20Dados-Prog3%202026%20%281%29-%20Giliard%20Gomes%20Martins%20-4410793%20-docx%20%285%29.docx)
+
+## Tecnologias
+
 - Python 3.x
 
-## ▶️ Como executar
-```bash
-# Questão 1
-python triagem_hospitalar.py
-
-# Questão 2
-python cadastro_estados.py
+Os exemplos de código estão dentro do documento Word. Este repositório não contém os arquivos executáveis `triagem_hospitalar.py` e `cadastro_estados.py`, portanto não é possível executá-los diretamente a partir dos comandos indicados anteriormente.
